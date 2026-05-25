@@ -36,6 +36,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# database (contains API keys and credentials)
+/data/
+
+# seed script with real API keys
+src/core/seed.ts
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
